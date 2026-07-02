@@ -151,7 +151,7 @@ jobs:
         continue-on-error: true
 
       # ── Step 9: Run Claude Code headless PCI DSS analysis ─────────────────
-      - name: 🤖 Claude Code: PCI DSS violation analysis
+      - name: "🤖 Claude Code: PCI DSS violation analysis"
         if: steps.changed-files.outputs.no_python_changes == 'false'
         id: claude-pci-check
         run: |
@@ -343,7 +343,7 @@ jobs:
           echo "📊 PR diff: $DIFF_LINES lines"
 
       # ── Step 6: Claude-as-Judge compliance scoring ────────────────────────
-      - name: 🏛️ Claude-as-Judge: Score compliance quality
+      - name: "🏛️ Claude-as-Judge: Score compliance quality"
         id: compliance-judge
         run: |
           mkdir -p ci_reports
