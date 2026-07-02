@@ -1,3 +1,4 @@
+# hook test
 """
 Module 3 — Banking Chatbot (lab stub)
 Extended in Module 6 Project 3 with PCI DSS compliance guardrails.
